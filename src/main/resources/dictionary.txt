@@ -1,0 +1,12 @@
+look | смотреть
+look forward | ожидать
+hello | привет
+good morning | доброе утро
+good night | спокойной ночи
+thank you | спасибо
+cat | кошка
+world | мир
+castle | замок
+forest | лес
+horse | лошадь
+dragon | дракон
